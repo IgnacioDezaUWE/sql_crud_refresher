@@ -9,10 +9,12 @@ store generally used for testing DBs).
 
 ## Requirements
 
-- Python 3.10 or higher — [download here](https://www.python.org/downloads/)
+- Python 3.10 or higher — [download Conda Here](https://www.anaconda.com/docs/getting-started/miniconda/install/overview)
 - The setup script downloads the Chinook database on first run
 
 That is all. Everything else is handled automatically.
+
+- In case you don't have these requirements, you can still run the ```sql_crud_refresher.ipynb``` notebook in [Google Colab](http://colab.research.google.com/), just go to that website, "upload" the notebook and it is good to go.
 
 ---
 
@@ -118,3 +120,8 @@ paste it into your browser manually.
 **The Setup cell in the notebook fails with a network error**
 Check your internet connection. The notebook downloads ~1 MB from GitHub on first
 run.
+
+--
+
+## Version 1.0.1
+Fixed issue where windows didn't understand the tmp folder. **Thanks Karan for the patch**
